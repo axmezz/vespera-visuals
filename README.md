@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="vespera-icon-v3.png" alt="Vespera Client Logo" width="128" />
+<img src="vespera-icon-v3.png" alt="Vespera Visuals Logo" width="128" />
 
-# Vespera Client
+# Vespera Visuals
 
 **Clean PvP Visuals & UI Mod for Minecraft 1.21.4 (Fabric)**
 
@@ -16,14 +16,14 @@
 
 ## ✨ O projekcie
 
-**Vespera Client** to lekki mod czysto wizualny (client-side) pod **Minecraft 1.21.4 (Fabric)**, zaprojektowany z myślą o płynnym PvP, czytelności ekranu i spójnym, fioletowym interfejsie. Skupia się na estetyce i komforcie rozgrywki — bez automatyzacji, cheaterstwa czy ingerencji w pakiety gry.
+**Vespera Visuals** to lekki mod czysto wizualny (client-side) pod **Minecraft 1.21.4 (Fabric)**, zaprojektowany z myślą o płynnym PvP, czytelności ekranu i spójnym, fioletowym interfejsie. Skupia się na estetyce i komforcie rozgrywki — bez automatyzacji, cheaterstwa czy ingerencji w pakiety gry.
 
 ---
 
 ## 🎯 Funkcje (PvP Visuals)
 
 * **Custom GUI & HUD** — fioletowe menu, przejrzyste panele i modularne elementy interfejsu
-* **Combat Clarity** — czytelniejsze wskaźniki efektów, zasięgu/celownika i stanu ekwipunku
+* **Combat Clarity** — czytelniejsze wskaźniki efektów, celownika i stanu ekwipunku
 * **Viewmodel & Animations** — subtelne poprawki pozycji broni/przedmiotów i animacji trafień
 * **FPS-Friendly Rendering** — ograniczenie zbędnego szumu wizualnego (cząsteczki, nakładki, efekty ekranu)
 * **Kompatybilność** — przystosowany do pracy obok modów optymalizacyjnych (np. Sodium)
@@ -32,16 +32,14 @@
 
 ## 📦 Instalacja
 
-1. Zainstaluj **Fabric Loader** dla wersji **1.21.4**.
-2. Pobierz **Fabric API** (oraz opcjonalnie **Mod Menu**, jeśli używasz).
-3. Wrzuć plik `.jar` **Vespera Client** do folderu `.minecraft/mods`.
-4. Uruchom grę i skonfiguruj moduły w menu moda.
+1. Pobierz najnowszą wersję pliku `.jar` z zakładki **[Releases](https://github.com/axmezz/vespera-visuals/releases)**.
+2. Zainstaluj **Fabric Loader** dla wersji **1.21.4**.
+3. Pobierz **Fabric API** (oraz opcjonalnie **Mod Menu**, jeśli używasz).
+4. Wrzuć plik `.jar` **Vespera Visuals** oraz **Fabric API** do folderu `.minecraft/mods`.
+5. Uruchom grę i skonfiguruj moduły w menu moda.
 
 ---
 
-## 🛠️ Budowanie ze źródeł
+## ⚖️ Zasady serwerów
 
-```bash
-git clone [https://github.com/TWOJ-NICK/vespera-client.git](https://github.com/TWOJ-NICK/vespera-client.git)
-cd vespera-client
-./gradlew build
+Mod zawiera wyłącznie funkcje wizualne po stronie klienta, jednak **każdy serwer ma własny regulamin** (np. dotyczące niestandardowych HUD-ów czy modyfikacji renderowania). Zawsze sprawdzaj zasady wybranego trybu przed wejściem do gry.
